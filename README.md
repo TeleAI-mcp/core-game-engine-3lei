@@ -1,2 +1,3 @@
-# core-game-engine-3lei
-Automated issue comment bot repository
+# Core Game Engine 3Lei
+
+Automated issue comment bot repository.
